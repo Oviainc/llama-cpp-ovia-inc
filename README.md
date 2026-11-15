@@ -1,3 +1,38 @@
+<p align="center">
+      <a href="https://github.com/ggml-org/llama.cpp">
+              <img src="https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/cover/llama-cpp/cover-llama-cpp-dark.svg" width="600" alt="Ovia Inc — llama.cpp cover">
+      </a>
+</p>
+# llama.cpp — Ovia Inc
+
+> Ovia Inc holds this fork of llama.cpp as part of the OVIA collection, where local model inference underpins the agent work we build and run.
+
+## What this project is
+
+llama.cpp is a plain C/C++ implementation for LLM (and VLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware — locally and in the cloud. Its main goal is to enable LLM inference with minimal setup and state-of-the-art performance, and it is built on top of the ggml tensor library. It offers a dependency-free C/C++ implementation, first-class Apple silicon support, x86 AVX, AVX2, AVX512, and AMX support, 1.5-bit to 8-bit integer quantization, custom CUDA kernels, Vulkan and SYCL backends, and CPU+GPU hybrid inference, along with llama-server and a built-in web UI.
+
+## Why this project sits in the OVIA collection
+
+Local, efficient model inference is the foundation of the OVIA agent work: it lets our agents run models close to the data, on hardware we control, without depending on a hosted API for every call. llama.cpp sits in the collection as the local-inference layer — the runtime that makes agent workloads practical on laptops, workstations, and servers, and that keeps inference costs and latency under our control. It also supports the context-engineering work, since the same runtime powers the local models that read, summarize, and act on our documents and data.
+
+## Story
+
+llama.cpp was selected from our standing shortlist and approved on November 15, 2026. It is the reference implementation for running large language models locally in C/C++, built on the ggml tensor library, with broad hardware support from Apple silicon to CUDA, Vulkan, and SYCL backends, and it ships with llama-server and a built-in web UI. We hold this fork so the OVIA collection has a stable, local inference runtime for the agent work we build and run.
+
+## OVIA modifications
+
+This repository is a fork of [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp).
+
+Our modifications are limited to this README section and repository metadata unless stated otherwise. The code is unchanged from the fork point.
+
+Credit remains with the upstream authors, and the licence is preserved: MIT License.
+
+This fork was created on November 15, 2026.
+
+---
+
+
+
 # llama.cpp
 
 ![llama.cpp](https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/cover/llama-cpp/cover-llama-cpp-dark.svg)
