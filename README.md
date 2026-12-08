@@ -9,11 +9,11 @@
 
 ## What this project is
 
-llama.cpp is a plain C/C++ implementation for LLM (and VLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware — locally and in the cloud. Its main goal is to enable LLM inference with minimal setup and state-of-the-art performance, and it is built on top of the ggml tensor library. It offers a dependency-free C/C++ implementation, first-class Apple silicon support, x86 AVX, AVX2, AVX512, and AMX support, 1.5-bit to 8-bit integer quantization, custom CUDA kernels, Vulkan and SYCL backends, and CPU+GPU hybrid inference, along with llama-server and a built-in web UI.
+llama.cpp is a plain C/C++ implementation for LLM (and VLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware, locally and in the cloud. Its main goal is to enable LLM inference with minimal setup and state-of-the-art performance, and it is built on top of the ggml tensor library. It offers a dependency-free C/C++ implementation, first-class Apple silicon support, x86 AVX, AVX2, AVX512, and AMX support, 1.5-bit to 8-bit integer quantization, custom CUDA kernels, Vulkan and SYCL backends, and CPU+GPU hybrid inference, along with llama-server and a built-in web UI.
 
 ## Why this project sits in the OVIA collection
 
-Local, efficient model inference is the foundation of the OVIA agent work: it lets our agents run models close to the data, on hardware we control, without depending on a hosted API for every call. llama.cpp sits in the collection as the local-inference layer — the runtime that makes agent workloads practical on laptops, workstations, and servers, and that keeps inference costs and latency under our control. It also supports the context-engineering work, since the same runtime powers the local models that read, summarize, and act on our documents and data.
+Local, efficient model inference is the foundation of the OVIA agent work: it lets our agents run models close to the data, on hardware we control, without depending on a hosted API for every call. llama.cpp sits in the collection as the local-inference layer, the runtime that makes agent workloads practical on laptops, workstations, and servers, and that keeps inference costs and latency under our control. It also supports the context-engineering work, since the same runtime powers the local models that read, summarize, and act on our documents and data.
 
 ## Story
 
